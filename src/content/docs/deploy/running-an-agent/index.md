@@ -23,9 +23,8 @@ Alternatively, you can roll your own binary cache, but some of the features wonâ
 
 ## Create a workspace {#create-a-workspace}
 
-Workspace is a set of agents you can deploy to.
-
-Start by [creating a workspace](https://app.cachix.org/deploy/).
+In [Cachix Deploy](https://app.cachix.org/deploy/), create a
+[workspace](/glossary.html#term-workspace) for the agents you want to deploy to.
 
 <span id="id3" class="legacy-anchor"></span>
 
