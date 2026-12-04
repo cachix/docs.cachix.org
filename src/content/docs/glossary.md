@@ -25,4 +25,6 @@ before it’s pushed to a <a href="/glossary.html#term-binary-cache"><span>binar
 </dd>
 <dt id="term-store-path">store path</dt><dd><p>Example: /nix/store/41zwxsdh0l66zvq2wqxnyx55xa1jn9b9-nixos-system-cherimoya-21.05.3367.fd8a7fd07da</p>
 </dd>
+<dt id="term-workspace">workspace</dt><dd><p>A group of <a href="#term-agent">agents</a> managed together in Cachix Deploy.</p>
+</dd>
 </dl>

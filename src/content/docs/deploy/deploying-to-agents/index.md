@@ -14,10 +14,13 @@ Start by [getting your agent running](/deploy/running-an-agent/index.html#runnin
 
 ## Get Deploy Activate Auth Token {#get-deploy-activate-auth-token}
 
-1. Click **“Start a Deployment”** [on your workspace](https://app.cachix.org/deploy/)
-2. Write the description of the token, for an example “github actions CD”
-3. Click **“Generate”**
-4. Copy the token and save it
+Generate an activation token to authenticate [`cachix deploy activate`](#activate-the-deployment).
+Running that command starts a deployment for the agents listed in your deployment specification.
+
+1. In your [Cachix Deploy workspace](https://app.cachix.org/deploy/), click **Start a Deployment** to open the token form.
+2. Enter a description for the token, such as “GitHub Actions CD”.
+3. Click **Generate**.
+4. Copy and save the token.
 
 ## Write Deploy specification {#write-deploy-specification}
 
